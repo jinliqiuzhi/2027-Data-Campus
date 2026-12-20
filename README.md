@@ -1,8 +1,8 @@
 # 2027 数据校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的数据方向的校招岗位，共 52 个，每天自动更新。
+最近 30 天企业官网新发布的数据方向的校招岗位，共 53 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_data_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -56,7 +56,7 @@
 - [数据仓库](#数据仓库)（3）
 - [爬虫工程师](#爬虫工程师)（1）
 - [数据采集](#数据采集)（1）
-- [其他](#其他)（2）
+- [其他](#其他)（3）
 
 ## 数据分析师
 
@@ -142,6 +142,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中央广播电视总台 | 数据运营与系统管理3人 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216968.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=other) |
 | 中国电科 | 数据分析处理-博士后 | 海口 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=other) |
 | 易普力 | 数智化岗 | 长沙 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194394.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=other) |
 
