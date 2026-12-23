@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
     {
       "id": 1217875,
@@ -67,14 +67,14 @@
       ],
       "posted_at": "2026-12-21T07:00:31",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-21T19:29:25.628470"
+      "last_seen_at": "2026-12-22T19:27:31.237429"
     },
     {
       "id": 1217264,
       "title": "2027届秋招-数据分析师（算法团队）",
       "company": "波克",
       "brand": "波克",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3v1YPf4Gvm031dr9Tk33adNK.png",
       "company_tags": [
         "unicorn"
       ],
@@ -131,14 +131,14 @@
       ],
       "posted_at": "2026-12-21T01:42:18.645000",
       "first_seen_at": "2026-12-21T19:05:43.353113",
-      "last_seen_at": "2026-12-21T19:06:42.520129"
+      "last_seen_at": "2026-12-22T19:03:53.504423"
     },
     {
       "id": 1212880,
       "title": "数据分析研究员",
       "company": "江苏康缘药业股份有限公司",
       "brand": "康缘药业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/R6wF52hy7Dx4xFJQC11WDiz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jJTvP2ppT0p4il8u7rH9Yh.png",
       "company_tags": [
         "listed"
       ],
@@ -188,14 +188,14 @@
       ],
       "posted_at": "2026-12-16T01:58:35",
       "first_seen_at": "2026-12-16T21:42:22.998610",
-      "last_seen_at": "2026-12-21T21:54:28.034043"
+      "last_seen_at": "2026-12-22T21:50:48.143904"
     },
     {
       "id": 1210308,
       "title": "数据分析师-校招",
       "company": "多比特信息",
       "brand": "多比特信息",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jfO9M3VwpRy44iq0ars8TR.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/6xwBf2u1kma4BAnUv1RnWNj.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/wedobest/46167#/job/26b674e7-9ed3-4667-b026-acbe75562f80",
       "status": "open",
@@ -259,14 +259,14 @@
       ],
       "posted_at": "2026-12-15T09:39:05",
       "first_seen_at": "2026-12-15T20:57:13.548531",
-      "last_seen_at": "2026-12-21T21:33:56.916442"
+      "last_seen_at": "2026-12-22T20:57:59.480510"
     },
     {
       "id": 1209368,
       "title": "数据治理员",
       "company": "上海数图健康医药科技有限公司",
       "brand": "上海数图健康医药科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4q8v8E3tRAvy1g0vvi236JPb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2lDhX62vW1LD3ZHhf11LR4YZ.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231537702808323344",
       "status": "open",
@@ -311,14 +311,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1209086,
       "title": "数据治理员",
       "company": "上海数图健康医药科技有限公司",
       "brand": "上海数图健康医药科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4q8v8E3tRAvy1g0vvi236JPb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2lDhX62vW1LD3ZHhf11LR4YZ.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231537702808323344",
       "status": "open",
@@ -363,14 +363,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1206625,
       "title": "数据研发工程师-2027届",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -420,7 +420,7 @@
       ],
       "posted_at": "2026-12-14T03:02:55.124000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1206617,
@@ -475,14 +475,14 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1202119,
       "title": "【27届校招】海外质量运营培训生（数据分析）",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -543,14 +543,14 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:53.564477",
-      "last_seen_at": "2026-12-21T19:36:24.029797"
+      "last_seen_at": "2026-12-22T19:36:20.769820"
     },
     {
       "id": 1202117,
       "title": "【27届校招】海外质量运营培训生（数据分析）",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -611,7 +611,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-21T19:36:02.787849"
+      "last_seen_at": "2026-12-22T19:35:59.953670"
     },
     {
       "id": 1203061,
@@ -680,14 +680,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1200652,
       "title": "2027电生理和无创脑刺激实验数据管理工程师（编外）",
       "company": "首都医科大学附属北京安定医院",
       "brand": "首都医科大学附属北京安定医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gvx4V4ah6l81MQFVt3gWPiW.jpg",
       "company_tags": [],
       "url": "https://bjad.zhiye.com/social/detail?jobAdId=f6dfdb96-0702-4093-9817-b2909c15d580",
       "status": "open",
@@ -740,14 +740,14 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-21T20:07:00.722698"
+      "last_seen_at": "2026-12-22T20:22:54.709747"
     },
     {
       "id": 1200842,
       "title": "财务数据分析师",
       "company": "首钢集团有限公司",
       "brand": "首钢集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/pu1gr1Bajm22YfmVS2nfGqy.png",
       "company_tags": [
         "soe",
         "listed"
@@ -797,14 +797,14 @@
       ],
       "posted_at": "2026-12-09T02:43:43",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1200823,
       "title": "招商金科-数据开发工程师(J34549)",
       "company": "招商局集团",
       "brand": "招商局集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kAymq3PDnRp2JEBslDDGvg.png",
       "company_tags": [
         "soe"
       ],
@@ -872,76 +872,14 @@
       ],
       "posted_at": "2026-12-09T01:40:54",
       "first_seen_at": "2026-12-09T21:05:36.069676",
-      "last_seen_at": "2026-12-21T20:18:16.771138"
-    },
-    {
-      "id": 1202888,
-      "title": "河南资本投资公司-数据科技产业板块-数据分析师",
-      "company": "河南国有资本运营集团有限公司",
-      "brand": "河南国有资本运营集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nQJyo1MuYWAPSppb3wEAmn.webp",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230414726197150639",
-      "status": "open",
-      "cities": [
-        "郑州",
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        },
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "数据科学"
-      ],
-      "graduation_requirement": "2027年应届毕业生（含毕业两年内未落实工作单位的择业期毕业生）",
-      "major_requirement": "硕士研究生及以上学历，统计学、数学、数据科学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python进行数据分析和可视化",
-        "AI应用实践能力"
-      ],
-      "posted_at": "2026-12-08T10:00:00",
-      "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:33:07.075305"
     },
     {
       "id": 1196600,
       "title": "数据开发运营",
       "company": "道旅科技",
       "brand": "道旅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2WwGzJ7k7tc3PpHZE38NOVH.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9kEMU117XvVC6QJ42ErcfS.png",
       "company_tags": [
         "listed"
       ],
@@ -1000,14 +938,14 @@
       ],
       "posted_at": "2026-12-08T03:41:14",
       "first_seen_at": "2026-12-08T19:12:22.635953",
-      "last_seen_at": "2026-12-21T20:51:42.250091"
+      "last_seen_at": "2026-12-22T21:05:46.040234"
     },
     {
       "id": 1197805,
       "title": "系统开发工程师",
       "company": "长春一汽国际招标有限公司",
       "brand": "长春一汽国际招标",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -1065,14 +1003,14 @@
       ],
       "posted_at": "2026-12-08T01:30:01",
       "first_seen_at": "2026-12-08T20:10:03.676484",
-      "last_seen_at": "2026-12-21T19:35:19.171111"
+      "last_seen_at": "2026-12-22T19:46:05.012356"
     },
     {
       "id": 1197402,
       "title": "【27届校招】海外技术质量运营培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1127,7 +1065,7 @@
       ],
       "posted_at": "2026-12-07T19:07:21.357000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-21T19:36:24.029797"
+      "last_seen_at": "2026-12-22T19:36:20.769820"
     },
     {
       "id": 1198134,
@@ -1185,7 +1123,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1194394,
@@ -1249,14 +1187,14 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-21T19:07:59.413136"
+      "last_seen_at": "2026-12-22T19:08:16.549066"
     },
     {
       "id": 1189991,
       "title": "27届-数据采集工程师（爬虫方向）",
       "company": "阶跃星辰",
       "brand": "阶跃星辰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/479zoJ3rLfGVYjKac38nslI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vIH9J40qOzB3wcY0s2OrKEs.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -1313,14 +1251,14 @@
       ],
       "posted_at": "2026-12-03T07:58:26",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-21T20:05:00.617824"
+      "last_seen_at": "2026-12-22T20:01:25.491029"
     },
     {
       "id": 1185148,
       "title": "伊利2027届校招-人力数据分析培训生（总部）",
       "company": "伊利股份",
       "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
       "company_tags": [
         "listed"
       ],
@@ -1376,14 +1314,14 @@
       ],
       "posted_at": "2026-12-03T07:45:29",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-21T19:01:06.843255"
+      "last_seen_at": "2026-12-22T19:01:09.453067"
     },
     {
       "id": 1185149,
       "title": "伊利2027届校招-人力培训生（总部-数据分析）",
       "company": "伊利股份",
       "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
       "company_tags": [
         "listed"
       ],
@@ -1436,7 +1374,7 @@
       ],
       "posted_at": "2026-12-03T07:39:43",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-21T19:01:06.843255"
+      "last_seen_at": "2026-12-22T19:01:09.453067"
     },
     {
       "id": 1184267,
@@ -1503,7 +1441,7 @@
       ],
       "posted_at": "2026-12-03T03:11:51",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1188096,
@@ -1557,7 +1495,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1183923,
@@ -1617,14 +1555,14 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:02:29.007451",
-      "last_seen_at": "2026-12-21T19:07:14.609503"
+      "last_seen_at": "2026-12-22T19:09:24.625019"
     },
     {
       "id": 1186281,
       "title": "数据分析师",
       "company": "粤芯半导体",
       "brand": "粤芯半导体",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/re8VX4xG3xNK35U4HPGzp.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2F8cxl2k111Q2eb25p2cnJGD.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -1678,14 +1616,14 @@
       ],
       "posted_at": "2026-12-01T08:46:53",
       "first_seen_at": "2026-12-03T16:41:52.165899",
-      "last_seen_at": "2026-12-21T20:09:19.821934"
+      "last_seen_at": "2026-12-22T20:25:17.448673"
     },
     {
       "id": 1190384,
       "title": "智能决策分析师岗",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1738,7 +1676,7 @@
       ],
       "posted_at": "2026-12-01T08:43:27",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1188547,
@@ -1797,7 +1735,7 @@
       ],
       "posted_at": "2026-12-01T08:25:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1186794,
@@ -1852,7 +1790,7 @@
       "skills": [],
       "posted_at": "2026-12-01T06:15:58",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1186804,
@@ -1914,7 +1852,7 @@
       ],
       "posted_at": "2026-12-01T05:40:01",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1183402,
@@ -1969,7 +1907,7 @@
       ],
       "posted_at": "2026-11-30T17:06:35",
       "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-21T20:36:47.319782"
+      "last_seen_at": "2026-12-22T20:50:49.857124"
     },
     {
       "id": 1183379,
@@ -2024,7 +1962,7 @@
       ],
       "posted_at": "2026-11-30T17:06:35",
       "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1188705,
@@ -2082,14 +2020,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188612,
       "title": "数据分析岗（国有正式内勤编制）",
       "company": "新华人寿保险股份有限公司金华中心支公司",
       "brand": "新华人寿保险股份有限公司金华中心支公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3GC14m2KwiID2YL7IVTAtZP.png",
       "company_tags": [
         "listed"
       ],
@@ -2136,7 +2074,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1183718,
@@ -2198,7 +2136,7 @@
       ],
       "posted_at": "2026-11-30T11:14:37",
       "first_seen_at": "2026-11-30T23:09:04.830937",
-      "last_seen_at": "2026-12-21T21:56:45.247245"
+      "last_seen_at": "2026-12-22T21:54:29.754401"
     },
     {
       "id": 1179356,
@@ -2257,7 +2195,7 @@
       ],
       "posted_at": "2026-11-27T15:19:54",
       "first_seen_at": "2026-11-27T23:13:00.825765",
-      "last_seen_at": "2026-12-21T22:06:27.125178"
+      "last_seen_at": "2026-12-22T22:05:43.257950"
     },
     {
       "id": 1179348,
@@ -2323,14 +2261,14 @@
       ],
       "posted_at": "2026-11-27T13:52:09",
       "first_seen_at": "2026-11-27T23:11:28.028926",
-      "last_seen_at": "2026-12-21T22:27:06.073768"
+      "last_seen_at": "2026-12-22T22:26:25.926464"
     },
     {
       "id": 1177333,
       "title": "2027校招-研发数字化工程师",
       "company": "法雷奥动力系统（南京）有限公司",
       "brand": "法雷奥动力系统",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3zfpCq2UnPSM4lRhCn3Cz7C7.png",
       "company_tags": [
         "foreign"
       ],
@@ -2402,14 +2340,14 @@
       ],
       "posted_at": "2026-11-27T11:14:00",
       "first_seen_at": "2026-11-27T19:27:41.740767",
-      "last_seen_at": "2026-12-21T20:42:44.958005"
+      "last_seen_at": "2026-12-22T20:57:12.323283"
     },
     {
       "id": 1183215,
       "title": "数智技术研发岗（大数据）",
       "company": "中国卫通集团股份有限公司",
       "brand": "中国卫通集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/141xYvAbWId2ogGL914c1t9.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2488,14 +2426,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:40:06.355847",
-      "last_seen_at": "2026-12-21T19:01:24.956676"
+      "last_seen_at": "2026-12-22T19:01:27.824223"
     },
     {
       "id": 1182821,
       "title": "数智技术研发岗（大数据）",
       "company": "中国卫通集团股份有限公司",
       "brand": "中国卫通集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ovoSJ4yLHMa32Nhnh1x8vPw.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lKKbA2UAeHK24FUtH1QZhy3.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2586,7 +2524,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:14:51.661800",
-      "last_seen_at": "2026-12-21T19:22:42.887766"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1176374,
@@ -2644,7 +2582,7 @@
       ],
       "posted_at": "2026-11-26T18:38:16",
       "first_seen_at": "2026-11-26T23:15:49.148157",
-      "last_seen_at": "2026-12-21T22:27:06.073768"
+      "last_seen_at": "2026-12-22T22:26:25.926464"
     },
     {
       "id": 1175111,
@@ -2714,7 +2652,7 @@
       "title": "【27届校招】大模型数据分析师",
       "company": "商汤科技",
       "brand": "商汤科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YejAT1RjIjLWDU8g1pMHcx.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BdMVe1s4OJ02SOtvXLAEZD.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2779,14 +2717,14 @@
       ],
       "posted_at": "2026-11-25T11:29:56.851000",
       "first_seen_at": "2026-11-25T21:11:34.161035",
-      "last_seen_at": "2026-12-21T19:29:31.321646"
+      "last_seen_at": "2026-12-22T19:27:33.211521"
     },
     {
       "id": 1172165,
       "title": "数据信息专业岗",
       "company": "中旅免税-中免集团（海南）运营总部有限公司",
       "brand": "中国旅游集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -2841,14 +2779,14 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1171713,
       "title": "研发人员",
       "company": "中国证券报有限责任公司",
       "brand": "中国证券报",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2906,7 +2844,7 @@
       "title": "淄博-数智研发岗（2027）",
       "company": "太保财险",
       "brand": "太保财险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nNaMCclxFq1ARpbX1iIw5U.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JA8JM32y2YwcCImX5hSVY.png",
       "company_tags": [
         "soe"
       ],
@@ -2958,14 +2896,14 @@
       ],
       "posted_at": "2026-11-24T14:28:22",
       "first_seen_at": "2026-11-24T21:29:20.501190",
-      "last_seen_at": "2026-12-21T19:12:06.042003"
+      "last_seen_at": "2026-12-22T19:11:10.437317"
     },
     {
       "id": 1168845,
       "title": "UAES2027_数据集成工程师（SH）",
       "company": "联合汽车电子有限公司",
       "brand": "联合汽车电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xh1ii2E3O4x3pEjZMUgkRU.png",
       "company_tags": [
         "foreign"
       ],
@@ -3020,14 +2958,14 @@
       ],
       "posted_at": "2026-11-24T14:17:59",
       "first_seen_at": "2026-11-24T20:56:18.008782",
-      "last_seen_at": "2026-12-21T20:07:35.456745"
+      "last_seen_at": "2026-12-22T19:56:43.648924"
     },
     {
       "id": 1168839,
       "title": "UAES2027_数据集成工程师（SH）",
       "company": "联合汽车电子有限公司",
       "brand": "联合汽车电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xh1ii2E3O4x3pEjZMUgkRU.png",
       "company_tags": [
         "foreign"
       ],
@@ -3082,314 +3020,7 @@
       ],
       "posted_at": "2026-11-24T14:17:59",
       "first_seen_at": "2026-11-24T20:53:25.287810",
-      "last_seen_at": "2026-12-21T19:36:28.729579"
-    },
-    {
-      "id": 1166007,
-      "title": "校招-数据分析师",
-      "company": "元气森林",
-      "brand": "元气森林",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1VcGNl1mKPda1iNLJM3Rdq93.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://k11pnjpvz1.jobs.feishu.cn/352020/position/7711289333638039827/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "数学类",
-        "统计学"
-      ],
-      "graduation_requirement": "本科及以上学历在读，统计学、数学等相关专业。",
-      "major_requirement": "统计学、数学等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "观远 BI、Tableau、Power BI 等任一种 BI 工具",
-        "SQL",
-        "多表关联、聚合、子查询及窗口函数",
-        "常用分析方法",
-        "基础算法模型"
-      ],
-      "posted_at": "2026-11-23T09:04:18.964000",
-      "first_seen_at": "2026-11-23T21:56:39.864475",
-      "last_seen_at": "2026-12-21T19:15:35.609312"
-    },
-    {
-      "id": 1165983,
-      "title": "校招-数据仓库开发工程师",
-      "company": "元气森林",
-      "brand": "元气森林",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1VcGNl1mKPda1iNLJM3Rdq93.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://k11pnjpvz1.jobs.feishu.cn/126537/position/7711286807329884443/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据仓库",
-      "education_min": "bachelor",
-      "years_min": 3,
-      "years_max": null,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "数学类",
-        "统计学类",
-        "计算机类"
-      ],
-      "graduation_requirement": "校招-数据仓库开发工程师",
-      "major_requirement": "本科及以上学历，计算机、统计、数学等相关专业，具有 3 年以上数仓开发经验。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "3_5",
-      "experience_requirement": "具有 3 年以上数仓开发经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": false,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "基于 MaxCompute、Hive 或 Spark SQL 等平台的数仓开发经验",
-        "复杂数据加工",
-        "任务排查",
-        "性能优化",
-        "维度建模",
-        "数仓分层设计",
-        "数据任务调度与运行维护经验",
-        "业务理解与沟通能力"
-      ],
-      "posted_at": "2026-11-23T08:53:42.743000",
-      "first_seen_at": "2026-11-23T21:55:07.353596",
-      "last_seen_at": "2026-12-21T19:15:36.850547"
-    },
-    {
-      "id": 1165523,
-      "title": "校招-数据仓库开发工程师",
-      "company": "元气森林",
-      "brand": "元气森林",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1VcGNl1mKPda1iNLJM3Rdq93.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://k11pnjpvz1.jobs.feishu.cn/index/position/7711286807329884443/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据仓库",
-      "education_min": "bachelor",
-      "years_min": 3,
-      "years_max": null,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "数学类",
-        "统计学类",
-        "计算机类"
-      ],
-      "graduation_requirement": "校招-数据仓库开发工程师",
-      "major_requirement": "计算机、统计、数学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "3_5",
-      "experience_requirement": "具有 3 年以上数仓开发经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "MaxCompute、Hive 或 Spark SQL 等平台的数仓开发经验",
-        "复杂数据加工",
-        "任务排查",
-        "性能优化",
-        "维度建模和数仓分层设计",
-        "数据模型设计、开发及上线维护",
-        "数据任务调度与运行维护经验",
-        "任务依赖、调度策略、监控和告警",
-        "业务理解与沟通能力"
-      ],
-      "posted_at": "2026-11-23T08:53:42.743000",
-      "first_seen_at": "2026-11-23T21:22:04.147156",
-      "last_seen_at": "2026-12-21T19:15:17.524894"
-    },
-    {
-      "id": 1165681,
-      "title": "知识工程管理岗",
-      "company": "中航通飞华南飞机工业有限公司",
-      "brand": "中航通飞华南飞机工业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2rmeTF41rhVSYJZj01gN7r2.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228320496117091474",
-      "status": "open",
-      "cities": [
-        "珠海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "珠海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6666,
-      "salary_max": 18000,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T21:39:55.563645",
-      "last_seen_at": "2026-12-21T19:01:26.144183"
-    },
-    {
-      "id": 1165680,
-      "title": "编研开发岗",
-      "company": "中航通飞华南飞机工业有限公司",
-      "brand": "中航通飞华南飞机工业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2rmeTF41rhVSYJZj01gN7r2.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228320924724628626",
-      "status": "open",
-      "cities": [
-        "珠海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "珠海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6666,
-      "salary_max": 18000,
-      "skills": [
-        "档案信息化",
-        "数字档案馆建设",
-        "档案管理系统升级",
-        "电子文件归档管理",
-        "元数据方案",
-        "四性检测",
-        "档案数据质量治理",
-        "数据质量监控机制",
-        "数据对接",
-        "接口开发协调",
-        "人工智能",
-        "知识图谱",
-        "大数据",
-        "知识图谱构建",
-        "知识抽取",
-        "本体设计",
-        "图谱可视化",
-        "智能问答",
-        "知识关联检索",
-        "档案编研",
-        "数据治理",
-        "信息化工具",
-        "编研方法"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T21:39:55.563645",
-      "last_seen_at": "2026-12-21T19:01:26.144183"
+      "last_seen_at": "2026-12-22T19:39:22.618360"
     }
   ]
 }
