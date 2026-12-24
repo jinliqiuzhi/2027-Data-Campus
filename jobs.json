@@ -1,7 +1,229 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1222574,
+      "title": "数据分析岗(J14576)",
+      "company": "北京北汽鹏龙汽车服务贸易股份有限公司",
+      "brand": "北京北汽鹏龙汽车服务贸易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=28e0567b-3fe3-43c0-aafc-e667c2602b52",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "应用统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历 数学、统计、计算机等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python等数据分析工具",
+        "数据建模能力",
+        "业务理解能力与逻辑思维",
+        "复杂业务问题的分析"
+      ],
+      "posted_at": "2026-12-23T12:13:51",
+      "first_seen_at": "2026-12-23T20:26:39.444094",
+      "last_seen_at": "2026-12-23T20:27:32.781030"
+    },
+    {
+      "id": 1221981,
+      "title": "数据工程师",
+      "company": "国家电投集团钍基能源科技有限公司",
+      "brand": "国家电投集团钍基能源科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BzvuVC1X6RaUnhh2n3cqH.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232690827757881739",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机科学与技术",
+        "软件工程",
+        "管理科学与工程类",
+        "信息资源管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "计算机科学与技术、软件工程、管理科学与工程、信息资源管理、电子信息类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据标准",
+        "主数据与元数据管理",
+        "数据目录维护",
+        "数据治理",
+        "多源数据接入与集成",
+        "数据底座与湖仓环境的运行维护",
+        "数据清洗",
+        "实体标注",
+        "特征集与训练集治理",
+        "数据质量管理",
+        "质量规则配置",
+        "稽核检查",
+        "问题跟踪与闭环整改",
+        "指标口径管理",
+        "专题分析",
+        "数据资产盘点",
+        "分级分类",
+        "授权台账维护",
+        "企业级知识库及数据资产建设",
+        "数据分析与应用体系建设",
+        "数据安全与合规",
+        "数据权限控制",
+        "访问审计",
+        "隐私保护",
+        "技术文档、操作手册和测试报告及相关体系文件的编写"
+      ],
+      "posted_at": "2026-12-23T06:15:41",
+      "first_seen_at": "2026-12-23T19:24:58.531426",
+      "last_seen_at": "2026-12-23T19:33:30.899840"
+    },
+    {
+      "id": 1221863,
+      "title": "数据工程师",
+      "company": "国家电投集团钍基能源科技有限公司",
+      "brand": "国家电投集团钍基能源科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BzvuVC1X6RaUnhh2n3cqH.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232690827757881739",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "管理科学与工程类",
+        "信息资源管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "计算机科学与技术、软件工程、管理科学与工程、信息资源管理、电子信息类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据标准",
+        "主数据与元数据管理",
+        "数据目录维护",
+        "数据治理制度落地",
+        "多源数据接入与集成",
+        "数据底座与湖仓环境的运行维护",
+        "数据清洗",
+        "实体标注",
+        "特征集与训练集治理",
+        "质量规则配置",
+        "稽核检查",
+        "问题跟踪与闭环整改",
+        "指标口径管理",
+        "专题分析",
+        "数据资产盘点",
+        "分级分类与授权台账维护",
+        "企业级知识库及数据资产建设",
+        "数据分析与应用体系建设",
+        "数据权限控制",
+        "访问审计",
+        "隐私保护",
+        "技术文档、操作手册和测试报告及相关体系文件的编写"
+      ],
+      "posted_at": "2026-12-23T06:15:41",
+      "first_seen_at": "2026-12-23T19:21:41.571843",
+      "last_seen_at": "2026-12-23T19:22:14.910231"
+    },
     {
       "id": 1217875,
       "title": "数智工程技术岗(J14418)",
@@ -67,7 +289,7 @@
       ],
       "posted_at": "2026-12-21T07:00:31",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-22T19:27:31.237429"
+      "last_seen_at": "2026-12-23T19:27:37.285023"
     },
     {
       "id": 1217264,
@@ -131,7 +353,7 @@
       ],
       "posted_at": "2026-12-21T01:42:18.645000",
       "first_seen_at": "2026-12-21T19:05:43.353113",
-      "last_seen_at": "2026-12-22T19:03:53.504423"
+      "last_seen_at": "2026-12-23T19:06:33.441207"
     },
     {
       "id": 1212880,
@@ -188,7 +410,7 @@
       ],
       "posted_at": "2026-12-16T01:58:35",
       "first_seen_at": "2026-12-16T21:42:22.998610",
-      "last_seen_at": "2026-12-22T21:50:48.143904"
+      "last_seen_at": "2026-12-23T21:54:32.203455"
     },
     {
       "id": 1210308,
@@ -259,7 +481,7 @@
       ],
       "posted_at": "2026-12-15T09:39:05",
       "first_seen_at": "2026-12-15T20:57:13.548531",
-      "last_seen_at": "2026-12-22T20:57:59.480510"
+      "last_seen_at": "2026-12-23T20:53:27.697658"
     },
     {
       "id": 1209368,
@@ -311,7 +533,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-22T19:25:27.102153"
+      "last_seen_at": "2026-12-23T19:25:28.152270"
     },
     {
       "id": 1209086,
@@ -363,7 +585,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-22T19:22:15.872487"
+      "last_seen_at": "2026-12-23T19:22:25.921706"
     },
     {
       "id": 1206625,
@@ -420,7 +642,7 @@
       ],
       "posted_at": "2026-12-14T03:02:55.124000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1206617,
@@ -475,7 +697,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
     },
     {
       "id": 1202119,
@@ -543,7 +765,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:53.564477",
-      "last_seen_at": "2026-12-22T19:36:20.769820"
+      "last_seen_at": "2026-12-23T19:36:26.509855"
     },
     {
       "id": 1202117,
@@ -611,7 +833,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-22T19:35:59.953670"
+      "last_seen_at": "2026-12-23T19:36:05.064193"
     },
     {
       "id": 1203061,
@@ -680,7 +902,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1200652,
@@ -740,7 +962,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-22T20:22:54.709747"
+      "last_seen_at": "2026-12-23T20:40:24.565701"
     },
     {
       "id": 1200842,
@@ -797,7 +1019,7 @@
       ],
       "posted_at": "2026-12-09T02:43:43",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1200823,
@@ -872,7 +1094,7 @@
       ],
       "posted_at": "2026-12-09T01:40:54",
       "first_seen_at": "2026-12-09T21:05:36.069676",
-      "last_seen_at": "2026-12-22T20:33:07.075305"
+      "last_seen_at": "2026-12-23T20:51:01.240895"
     },
     {
       "id": 1196600,
@@ -938,7 +1160,7 @@
       ],
       "posted_at": "2026-12-08T03:41:14",
       "first_seen_at": "2026-12-08T19:12:22.635953",
-      "last_seen_at": "2026-12-22T21:05:46.040234"
+      "last_seen_at": "2026-12-23T21:15:56.789622"
     },
     {
       "id": 1197805,
@@ -1065,7 +1287,7 @@
       ],
       "posted_at": "2026-12-07T19:07:21.357000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-22T19:36:20.769820"
+      "last_seen_at": "2026-12-23T19:36:26.509855"
     },
     {
       "id": 1198134,
@@ -1123,7 +1345,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1194394,
@@ -1187,7 +1409,7 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-22T19:08:16.549066"
+      "last_seen_at": "2026-12-23T19:07:55.188326"
     },
     {
       "id": 1189991,
@@ -1251,7 +1473,7 @@
       ],
       "posted_at": "2026-12-03T07:58:26",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-22T20:01:25.491029"
+      "last_seen_at": "2026-12-23T19:59:16.098776"
     },
     {
       "id": 1185148,
@@ -1314,7 +1536,7 @@
       ],
       "posted_at": "2026-12-03T07:45:29",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-22T19:01:09.453067"
+      "last_seen_at": "2026-12-23T19:01:08.172137"
     },
     {
       "id": 1185149,
@@ -1374,7 +1596,7 @@
       ],
       "posted_at": "2026-12-03T07:39:43",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-22T19:01:09.453067"
+      "last_seen_at": "2026-12-23T19:01:08.172137"
     },
     {
       "id": 1184267,
@@ -1441,7 +1663,7 @@
       ],
       "posted_at": "2026-12-03T03:11:51",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-22T19:07:45.167117"
+      "last_seen_at": "2026-12-23T19:07:26.234437"
     },
     {
       "id": 1188096,
@@ -1495,7 +1717,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1183923,
@@ -1555,7 +1777,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:02:29.007451",
-      "last_seen_at": "2026-12-22T19:09:24.625019"
+      "last_seen_at": "2026-12-23T19:11:37.541454"
     },
     {
       "id": 1186281,
@@ -1616,7 +1838,7 @@
       ],
       "posted_at": "2026-12-01T08:46:53",
       "first_seen_at": "2026-12-03T16:41:52.165899",
-      "last_seen_at": "2026-12-22T20:25:17.448673"
+      "last_seen_at": "2026-12-23T20:42:39.045138"
     },
     {
       "id": 1190384,
@@ -1676,7 +1898,7 @@
       ],
       "posted_at": "2026-12-01T08:43:27",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1188547,
@@ -1735,7 +1957,7 @@
       ],
       "posted_at": "2026-12-01T08:25:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1186794,
@@ -1790,7 +2012,7 @@
       "skills": [],
       "posted_at": "2026-12-01T06:15:58",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-22T20:30:50.834148"
+      "last_seen_at": "2026-12-23T20:48:51.704654"
     },
     {
       "id": 1186804,
@@ -1852,7 +2074,7 @@
       ],
       "posted_at": "2026-12-01T05:40:01",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-22T20:30:50.834148"
+      "last_seen_at": "2026-12-23T20:48:51.704654"
     },
     {
       "id": 1183402,
@@ -1907,7 +2129,7 @@
       ],
       "posted_at": "2026-11-30T17:06:35",
       "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-22T20:50:49.857124"
+      "last_seen_at": "2026-12-23T21:04:48.137281"
     },
     {
       "id": 1183379,
@@ -1962,7 +2184,7 @@
       ],
       "posted_at": "2026-11-30T17:06:35",
       "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-22T20:30:50.834148"
+      "last_seen_at": "2026-12-23T20:48:51.704654"
     },
     {
       "id": 1188705,
@@ -2020,7 +2242,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1188612,
@@ -2074,7 +2296,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1183718,
@@ -2136,7 +2358,7 @@
       ],
       "posted_at": "2026-11-30T11:14:37",
       "first_seen_at": "2026-11-30T23:09:04.830937",
-      "last_seen_at": "2026-12-22T21:54:29.754401"
+      "last_seen_at": "2026-12-23T21:56:29.960976"
     },
     {
       "id": 1179356,
@@ -2195,7 +2417,7 @@
       ],
       "posted_at": "2026-11-27T15:19:54",
       "first_seen_at": "2026-11-27T23:13:00.825765",
-      "last_seen_at": "2026-12-22T22:05:43.257950"
+      "last_seen_at": "2026-12-23T22:06:35.054631"
     },
     {
       "id": 1179348,
@@ -2261,7 +2483,7 @@
       ],
       "posted_at": "2026-11-27T13:52:09",
       "first_seen_at": "2026-11-27T23:11:28.028926",
-      "last_seen_at": "2026-12-22T22:26:25.926464"
+      "last_seen_at": "2026-12-23T22:27:04.225816"
     },
     {
       "id": 1177333,
@@ -2340,7 +2562,7 @@
       ],
       "posted_at": "2026-11-27T11:14:00",
       "first_seen_at": "2026-11-27T19:27:41.740767",
-      "last_seen_at": "2026-12-22T20:57:12.323283"
+      "last_seen_at": "2026-12-23T20:40:41.936256"
     },
     {
       "id": 1183215,
@@ -2426,7 +2648,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:40:06.355847",
-      "last_seen_at": "2026-12-22T19:01:27.824223"
+      "last_seen_at": "2026-12-23T19:01:23.957892"
     },
     {
       "id": 1182821,
@@ -2524,7 +2746,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:14:51.661800",
-      "last_seen_at": "2026-12-22T19:22:44.625343"
+      "last_seen_at": "2026-12-23T19:22:56.592288"
     },
     {
       "id": 1176374,
@@ -2582,7 +2804,7 @@
       ],
       "posted_at": "2026-11-26T18:38:16",
       "first_seen_at": "2026-11-26T23:15:49.148157",
-      "last_seen_at": "2026-12-22T22:26:25.926464"
+      "last_seen_at": "2026-12-23T22:27:04.225816"
     },
     {
       "id": 1175111,
@@ -2717,7 +2939,7 @@
       ],
       "posted_at": "2026-11-25T11:29:56.851000",
       "first_seen_at": "2026-11-25T21:11:34.161035",
-      "last_seen_at": "2026-12-22T19:27:33.211521"
+      "last_seen_at": "2026-12-23T19:29:34.272811"
     },
     {
       "id": 1172165,
@@ -2779,7 +3001,7 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-22T19:19:51.901227"
+      "last_seen_at": "2026-12-23T19:19:42.839832"
     },
     {
       "id": 1171713,
@@ -2838,189 +3060,6 @@
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:50:18.628620",
       "last_seen_at": "2026-12-11T12:03:59.285054"
-    },
-    {
-      "id": 1169106,
-      "title": "淄博-数智研发岗（2027）",
-      "company": "太保财险",
-      "brand": "太保财险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JA8JM32y2YwcCImX5hSVY.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/cpicproperty/172531#/job/0ef8c04e-a330-4958-a2d3-4e0ec44a8f0f",
-      "status": "open",
-      "cities": [
-        "淄博"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "淄博"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "数学类",
-        "计算机类"
-      ],
-      "graduation_requirement": "淄博-数智研发岗（2027）\n本科及以上学历，数学、计算机相关专业应届毕业生或预计27年毕业的实习生；",
-      "major_requirement": "本科及以上学历，数学、计算机相关专业应届毕业生或预计27年毕业的实习生；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python等计算机语言",
-        "可视化、自动化测试工具",
-        "大语言模型类工具",
-        "数据处理和分析能力"
-      ],
-      "posted_at": "2026-11-24T14:28:22",
-      "first_seen_at": "2026-11-24T21:29:20.501190",
-      "last_seen_at": "2026-12-22T19:11:10.437317"
-    },
-    {
-      "id": 1168845,
-      "title": "UAES2027_数据集成工程师（SH）",
-      "company": "联合汽车电子有限公司",
-      "brand": "联合汽车电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xh1ii2E3O4x3pEjZMUgkRU.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9512992&jobid=174314298",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": "UAES2027_数据集成工程师（SH）\n经验要求：在校生/应届生\n1、统招硕士及以上学历应届毕业生，计算机相关专业；",
-      "major_requirement": "统招硕士及以上学历应届毕业生，计算机相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生/应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 15000,
-      "salary_max": 30000,
-      "skills": [
-        "AI应用",
-        "数仓建设",
-        "数据治理",
-        "数据建模",
-        "知识治理",
-        "数仓平台基本概念",
-        "一种开发语言",
-        "产品思维意识"
-      ],
-      "posted_at": "2026-11-24T14:17:59",
-      "first_seen_at": "2026-11-24T20:56:18.008782",
-      "last_seen_at": "2026-12-22T19:56:43.648924"
-    },
-    {
-      "id": 1168839,
-      "title": "UAES2027_数据集成工程师（SH）",
-      "company": "联合汽车电子有限公司",
-      "brand": "联合汽车电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xh1ii2E3O4x3pEjZMUgkRU.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9512992&jobid=174314298",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": "UAES2027_数据集成工程师（SH）\n统招硕士及以上学历应届毕业生，计算机相关专业\n在校生/应届生",
-      "major_requirement": "统招硕士及以上学历应届毕业生，计算机相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生/应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 15000,
-      "salary_max": 30000,
-      "skills": [
-        "AI应用",
-        "数仓建设",
-        "数据治理",
-        "数仓平台基本概念",
-        "数据建模",
-        "知识治理",
-        "产品思维",
-        "一种开发语言"
-      ],
-      "posted_at": "2026-11-24T14:17:59",
-      "first_seen_at": "2026-11-24T20:53:25.287810",
-      "last_seen_at": "2026-12-22T19:39:22.618360"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的数据方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **48** 个，每天自动更新。
 
-最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [数据分析师](#数据分析师)（24）
-- [数据治理](#数据治理)（12）
+- [数据分析师](#数据分析师)（25）
+- [数据治理](#数据治理)（11）
 - [数据开发](#数据开发)（6）
 - [数据仓库](#数据仓库)（1）
 - [爬虫工程师](#爬虫工程师)（1）
@@ -42,6 +42,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **北京北汽鹏龙汽车服务贸易** | **[数据分析岗(J14576)](https://jinliqiuzhi.com/jobs/1222574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 北京 | 2026-12-23 | — |
 | **波克** | **[2027届秋招-数据分析师（算法团队）](https://jinliqiuzhi.com/jobs/1217264.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 上海 | 2026-12-21 | — |
 | **康缘药业** | **[数据分析研究员](https://jinliqiuzhi.com/jobs/1212880.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 连云港 | 2026-12-16 | — |
 | **多比特信息** | **[数据分析师-校招](https://jinliqiuzhi.com/jobs/1210308.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 武汉 | 2026-12-15 | — |
@@ -71,6 +72,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **国家电投集团钍基能源科技** | **[数据工程师](https://jinliqiuzhi.com/jobs/1221981.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 上海 | 2026-12-23 | — |
+| ↳ | **[数据工程师](https://jinliqiuzhi.com/jobs/1221863.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 上海 | 2026-12-23 | — |
 | **上海数图健康医药科技** | **[数据治理员](https://jinliqiuzhi.com/jobs/1209368.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 上海 | 2026-12-15 | — |
 | ↳ | **[数据治理员](https://jinliqiuzhi.com/jobs/1209086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 上海 | 2026-12-15 | — |
 | **湖北省招标** | **[技术专员](https://jinliqiuzhi.com/jobs/1198134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 武汉 | 2026-12-08 | — |
@@ -80,9 +83,6 @@
 | **核工业理化工程研究院** | **[核理化院-数据治理工程师(J31653)](https://jinliqiuzhi.com/jobs/1186804.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 天津 | 2026-12-01 | — |
 | **中国卫通集团** | **[数智技术研发岗（大数据）](https://jinliqiuzhi.com/jobs/1183215.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 北京 | 2026-11-27 | — |
 | ↳ | **[数智技术研发岗（大数据）](https://jinliqiuzhi.com/jobs/1182821.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 北京 | 2026-11-27 | — |
-| **太保财险** | **[淄博-数智研发岗（2027）](https://jinliqiuzhi.com/jobs/1169106.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 淄博 | 2026-11-24 | — |
-| **联合汽车电子** | **[UAES2027_数据集成工程师（SH）](https://jinliqiuzhi.com/jobs/1168845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 上海 | 2026-11-24 | — |
-| ↳ | **[UAES2027_数据集成工程师（SH）](https://jinliqiuzhi.com/jobs/1168839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 上海 | 2026-11-24 | — |
 
 ## 数据开发
 
