@@ -1,8 +1,8 @@
 # 2027 数据校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的数据方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **40** 个，每天自动更新。
+最近 30 天企业官网新发布的数据方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **42** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>40</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/data.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_data_campus">锦鲤求职 · 数据校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>42</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/data.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_data_campus">锦鲤求职 · 数据校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/data.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_data_campus">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [数据分析师](#数据分析师)（19）
+- [数据分析师](#数据分析师)（21）
 - [数据治理](#数据治理)（10）
 - [数据开发](#数据开发)（5）
 - [数据仓库](#数据仓库)（1）
@@ -42,6 +42,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **蕉内** | **[数据分析师(J12515)](https://jinliqiuzhi.com/jobs/1228006.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 深圳 | 2026-12-28 | — |
+| **河钢股份** | **[信息分析](https://jinliqiuzhi.com/jobs/1228567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 北京 | 2026-12-28 | — |
 | **北京北汽鹏龙汽车服务贸易** | **[数据分析岗(J14576)](https://jinliqiuzhi.com/jobs/1222574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 北京 | 2026-12-23 | — |
 | **波克** | **[2027届秋招-数据分析师（算法团队）](https://jinliqiuzhi.com/jobs/1217264.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 上海 | 2026-12-21 | — |
 | **康缘药业** | **[数据分析研究员](https://jinliqiuzhi.com/jobs/1212880.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88)** | 连云港 | 2026-12-16 | — |
