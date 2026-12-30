@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "from": "2026-11-30",
+  "updated": "2026-12-30",
+  "from": "2026-12-01",
   "jobs": [
     {
       "id": 1228006,
@@ -56,7 +56,7 @@
       ],
       "posted_at": "2026-12-28T08:03:35",
       "first_seen_at": "2026-12-28T20:01:34.567656",
-      "last_seen_at": "2026-12-28T20:02:14.042913"
+      "last_seen_at": "2026-12-29T19:35:33.168195"
     },
     {
       "id": 1228567,
@@ -116,7 +116,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:56:23.615661",
-      "last_seen_at": "2026-12-28T20:58:23.105747"
+      "last_seen_at": "2026-12-29T19:33:04.794095"
     },
     {
       "id": 1225594,
@@ -186,7 +186,7 @@
       ],
       "posted_at": "2026-12-25T01:24:00.456000",
       "first_seen_at": "2026-12-25T19:16:40.539493",
-      "last_seen_at": "2026-12-28T19:14:50.893718"
+      "last_seen_at": "2026-12-29T19:30:54.362034"
     },
     {
       "id": 1224807,
@@ -264,7 +264,7 @@
       ],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-28T21:02:24.738194"
+      "last_seen_at": "2026-12-29T20:45:08.753168"
     },
     {
       "id": 1222574,
@@ -324,7 +324,7 @@
       ],
       "posted_at": "2026-12-23T12:13:51",
       "first_seen_at": "2026-12-23T20:26:39.444094",
-      "last_seen_at": "2026-12-28T20:15:17.327634"
+      "last_seen_at": "2026-12-29T19:53:14.681264"
     },
     {
       "id": 1221981,
@@ -406,7 +406,7 @@
       ],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-28T19:26:57.899257"
+      "last_seen_at": "2026-12-29T19:28:59.137018"
     },
     {
       "id": 1221863,
@@ -486,7 +486,7 @@
       ],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-28T19:23:44.087372"
+      "last_seen_at": "2026-12-29T19:23:44.599889"
     },
     {
       "id": 1217875,
@@ -553,7 +553,7 @@
       ],
       "posted_at": "2026-12-21T07:00:31",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-28T19:29:32.070750"
+      "last_seen_at": "2026-12-29T19:33:31.748073"
     },
     {
       "id": 1217264,
@@ -617,7 +617,7 @@
       ],
       "posted_at": "2026-12-21T01:42:18.645000",
       "first_seen_at": "2026-12-21T19:05:43.353113",
-      "last_seen_at": "2026-12-28T19:05:05.413521"
+      "last_seen_at": "2026-12-29T19:06:07.766716"
     },
     {
       "id": 1212880,
@@ -674,7 +674,7 @@
       ],
       "posted_at": "2026-12-16T01:58:35",
       "first_seen_at": "2026-12-16T21:42:22.998610",
-      "last_seen_at": "2026-12-28T21:59:50.959679"
+      "last_seen_at": "2026-12-29T22:02:26.472547"
     },
     {
       "id": 1210308,
@@ -745,7 +745,7 @@
       ],
       "posted_at": "2026-12-15T09:39:05",
       "first_seen_at": "2026-12-15T20:57:13.548531",
-      "last_seen_at": "2026-12-28T21:01:36.757828"
+      "last_seen_at": "2026-12-29T21:05:29.819952"
     },
     {
       "id": 1209368,
@@ -797,7 +797,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-28T19:27:27.601543"
+      "last_seen_at": "2026-12-29T19:31:24.849467"
     },
     {
       "id": 1209086,
@@ -849,7 +849,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-28T19:24:19.746168"
+      "last_seen_at": "2026-12-29T19:24:15.804425"
     },
     {
       "id": 1206625,
@@ -906,7 +906,7 @@
       ],
       "posted_at": "2026-12-14T03:02:55.124000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-28T19:21:39.055812"
+      "last_seen_at": "2026-12-29T19:25:06.987342"
     },
     {
       "id": 1206617,
@@ -961,7 +961,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-28T19:21:40.482309"
+      "last_seen_at": "2026-12-29T19:19:48.086202"
     },
     {
       "id": 1202119,
@@ -1029,7 +1029,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:53.564477",
-      "last_seen_at": "2026-12-28T19:36:33.337016"
+      "last_seen_at": "2026-12-29T19:40:23.253389"
     },
     {
       "id": 1202117,
@@ -1097,7 +1097,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-28T19:36:09.648258"
+      "last_seen_at": "2026-12-29T19:40:01.217790"
     },
     {
       "id": 1203061,
@@ -1166,7 +1166,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-28T20:46:43.396479"
+      "last_seen_at": "2026-12-29T19:55:01.140820"
     },
     {
       "id": 1200652,
@@ -1226,7 +1226,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-28T20:29:15.142078"
+      "last_seen_at": "2026-12-29T20:09:18.524940"
     },
     {
       "id": 1200842,
@@ -1283,7 +1283,7 @@
       ],
       "posted_at": "2026-12-09T02:43:43",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1200823,
@@ -1358,7 +1358,7 @@
       ],
       "posted_at": "2026-12-09T01:40:54",
       "first_seen_at": "2026-12-09T21:05:36.069676",
-      "last_seen_at": "2026-12-28T20:39:06.059639"
+      "last_seen_at": "2026-12-29T20:19:39.120597"
     },
     {
       "id": 1196600,
@@ -1424,72 +1424,7 @@
       ],
       "posted_at": "2026-12-08T03:41:14",
       "first_seen_at": "2026-12-08T19:12:22.635953",
-      "last_seen_at": "2026-12-28T21:08:50.182428"
-    },
-    {
-      "id": 1197805,
-      "title": "系统开发工程师",
-      "company": "长春一汽国际招标有限公司",
-      "brand": "长春一汽国际招标",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b175da0db8e917667425528&recruitType=1",
-      "status": "open",
-      "cities": [
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据开发",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "本科及以上学历的应届毕业生，硕士研究生优先；\n2027校园招聘",
-      "major_requirement": "专业要求：计算机、软件等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI大模型及向量数据库的技术选型、架构设计与运维管理",
-        "数据采集、清洗、转换及治理",
-        "数据模型开发",
-        "大模型微调验证",
-        "AI迭代开发流程与质量管控体系",
-        "全链路数据质量监管",
-        "数据报表导出",
-        "数据可视化看板开发",
-        "英语四级",
-        "英语六级"
-      ],
-      "posted_at": "2026-12-08T01:30:01",
-      "first_seen_at": "2026-12-08T20:10:03.676484",
-      "last_seen_at": "2026-12-27T20:32:18.621085"
+      "last_seen_at": "2026-12-29T20:58:48.152662"
     },
     {
       "id": 1197402,
@@ -1551,7 +1486,7 @@
       ],
       "posted_at": "2026-12-07T19:07:21.357000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-28T19:36:33.337016"
+      "last_seen_at": "2026-12-29T19:40:23.253389"
     },
     {
       "id": 1198134,
@@ -1609,7 +1544,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1194394,
@@ -1673,7 +1608,7 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-28T19:10:24.057576"
+      "last_seen_at": "2026-12-29T19:07:37.944847"
     },
     {
       "id": 1189991,
@@ -1737,7 +1672,7 @@
       ],
       "posted_at": "2026-12-03T07:58:26",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-28T19:59:27.414433"
+      "last_seen_at": "2026-12-29T19:56:53.545955"
     },
     {
       "id": 1185148,
@@ -1800,7 +1735,7 @@
       ],
       "posted_at": "2026-12-03T07:45:29",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-28T19:01:07.890510"
+      "last_seen_at": "2026-12-29T19:01:06.089128"
     },
     {
       "id": 1185149,
@@ -1860,7 +1795,7 @@
       ],
       "posted_at": "2026-12-03T07:39:43",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-28T19:01:07.890510"
+      "last_seen_at": "2026-12-29T19:01:06.089128"
     },
     {
       "id": 1184267,
@@ -1927,7 +1862,7 @@
       ],
       "posted_at": "2026-12-03T03:11:51",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-28T19:09:52.788039"
+      "last_seen_at": "2026-12-29T19:07:08.846033"
     },
     {
       "id": 1188096,
@@ -1981,7 +1916,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1183923,
@@ -2041,7 +1976,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:02:29.007451",
-      "last_seen_at": "2026-12-28T19:11:18.178551"
+      "last_seen_at": "2026-12-29T19:23:34.308680"
     },
     {
       "id": 1186281,
@@ -2102,7 +2037,7 @@
       ],
       "posted_at": "2026-12-01T08:46:53",
       "first_seen_at": "2026-12-03T16:41:52.165899",
-      "last_seen_at": "2026-12-28T20:30:22.851215"
+      "last_seen_at": "2026-12-29T20:08:59.604556"
     },
     {
       "id": 1190384,
@@ -2162,7 +2097,7 @@
       ],
       "posted_at": "2026-12-01T08:43:27",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-28T20:23:17.894766"
+      "last_seen_at": "2026-12-29T20:36:01.671428"
     },
     {
       "id": 1188547,
@@ -2221,7 +2156,7 @@
       ],
       "posted_at": "2026-12-01T08:25:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1186794,
@@ -2276,7 +2211,7 @@
       "skills": [],
       "posted_at": "2026-12-01T06:15:58",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
+      "last_seen_at": "2026-12-29T20:15:30.239180"
     },
     {
       "id": 1186804,
@@ -2338,291 +2273,7 @@
       ],
       "posted_at": "2026-12-01T05:40:01",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
-    },
-    {
-      "id": 1183402,
-      "title": "核理化院-数据分析与故障诊断岗(J31645)",
-      "company": "核工业理化工程研究院",
-      "brand": "核工业理化工程研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=a7c0506d-7731-45fd-aa18-b010482caf19",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "机械设计与工程/动力工程等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "装备健康状态监测与诊断方法",
-        "办公软件"
-      ],
-      "posted_at": "2026-11-30T17:06:35",
-      "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-28T20:52:47.128114"
-    },
-    {
-      "id": 1183379,
-      "title": "核理化院-数据分析与故障诊断岗(J31645)",
-      "company": "核工业理化工程研究院",
-      "brand": "核工业理化工程研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=a7c0506d-7731-45fd-aa18-b010482caf19",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "机械设计与工程/动力工程等相关专业，博士及以上学历;",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "装备健康状态监测与诊断方法",
-        "办公软件"
-      ],
-      "posted_at": "2026-11-30T17:06:35",
-      "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
-    },
-    {
-      "id": 1188705,
-      "title": "数据分析师（官方ETC）",
-      "company": "河南省视博电子股份有限公司",
-      "brand": "河南省视博电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cSuHNu1uM73Fc2z22LJOHz.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229505703113396216",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "计算机类"
-      ],
-      "graduation_requirement": "应届硕士及以上学历，统计学、数学、计算机、经管类相关专业。",
-      "major_requirement": "统计学、数学、计算机、经管类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7000,
-      "salary_max": 12000,
-      "skills": [
-        "Excel",
-        "SQL",
-        "逻辑分析能力",
-        "文字总结能力"
-      ],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
-    },
-    {
-      "id": 1188612,
-      "title": "数据分析岗（国有正式内勤编制）",
-      "company": "新华人寿保险股份有限公司金华中心支公司",
-      "brand": "新华人寿保险股份有限公司金华中心支公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3GC14m2KwiID2YL7IVTAtZP.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229469196277252124",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "专业不限，数据分析/经济管理类优先；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 10000,
-      "skills": [
-        "组织协调",
-        "沟通表达",
-        "逻辑分析能力",
-        "数字敏感度"
-      ],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
-    },
-    {
-      "id": 1183718,
-      "title": "2027届校招-数据开发方向(J13402)",
-      "company": "蜜雪集团",
-      "brand": "蜜雪集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4eECt13WLclM1zlE9S298I7P.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://mxbc1997.zhiye.com/campus/detail?jobAdId=94045431-6ed3-4fe5-b3ba-b42783ee07d1",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据开发",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "计算机类"
-      ],
-      "graduation_requirement": "2027届校招-数据开发方向(J13402)\n2027 届本科及以上学历,计算机、统计学、数学等相关专业;",
-      "major_requirement": "2027 届本科及以上学历,计算机、统计学、数学等相关专业;",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL 功底",
-        "数据仓库建模理论",
-        "Hive、Spark、Flink 等大数据组件",
-        "主流 BI 工具",
-        "问题分析与数据可视化表达能力"
-      ],
-      "posted_at": "2026-11-30T11:14:37",
-      "first_seen_at": "2026-11-30T23:09:04.830937",
-      "last_seen_at": "2026-12-28T21:54:29.010546"
+      "last_seen_at": "2026-12-29T20:15:30.239180"
     }
   ]
 }
