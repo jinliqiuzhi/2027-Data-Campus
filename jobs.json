@@ -1,66 +1,7 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
-    {
-      "id": 1232174,
-      "title": "助理大数据工程师",
-      "company": "达瑞电子",
-      "brand": "达瑞电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YbDxDiOkQs1n6jSb3IDdr9.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://dgtarry.zhiye.com/campus/detail?jobAdId=3bf923dd-b3b5-4249-9f81-280213fcb11c",
-      "status": "open",
-      "cities": [
-        "东莞"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "东莞"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据开发",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "计算机类",
-        "数据科学与大数据技术",
-        "信息管理与信息系统"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "统招本科及以上学历，数据科学与大数据技术/计算机/信息管理相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 11000,
-      "salary_max": 15000,
-      "skills": [
-        "SQL 多表关联与窗口函数",
-        "BI 工具",
-        "Python 数据清洗与统计分析",
-        "OEE、良率等制造指标"
-      ],
-      "posted_at": "2026-12-30T01:03:42",
-      "first_seen_at": "2026-12-30T20:35:32.720267",
-      "last_seen_at": "2026-12-30T20:36:29.012169"
-    },
     {
       "id": 1231511,
       "title": "地信遥感工程师(J10578)",
@@ -115,7 +56,7 @@
       ],
       "posted_at": "2026-12-29T13:10:20",
       "first_seen_at": "2026-12-30T19:24:49.184375",
-      "last_seen_at": "2026-12-30T19:35:23.230397"
+      "last_seen_at": "2026-12-31T19:28:49.419225"
     },
     {
       "id": 1228006,
@@ -171,7 +112,7 @@
       ],
       "posted_at": "2026-12-28T08:03:35",
       "first_seen_at": "2026-12-28T20:01:34.567656",
-      "last_seen_at": "2026-12-30T19:30:06.727602"
+      "last_seen_at": "2026-12-31T19:31:31.583714"
     },
     {
       "id": 1228567,
@@ -231,7 +172,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:56:23.615661",
-      "last_seen_at": "2026-12-30T19:52:59.137492"
+      "last_seen_at": "2026-12-31T20:53:14.723484"
     },
     {
       "id": 1225594,
@@ -301,7 +242,7 @@
       ],
       "posted_at": "2026-12-25T01:24:00.456000",
       "first_seen_at": "2026-12-25T19:16:40.539493",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1224807,
@@ -379,7 +320,7 @@
       ],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-30T21:06:24.232827"
+      "last_seen_at": "2026-12-31T20:41:01.626028"
     },
     {
       "id": 1222574,
@@ -439,7 +380,7 @@
       ],
       "posted_at": "2026-12-23T12:13:51",
       "first_seen_at": "2026-12-23T20:26:39.444094",
-      "last_seen_at": "2026-12-30T19:41:30.103035"
+      "last_seen_at": "2026-12-31T19:47:41.166414"
     },
     {
       "id": 1221981,
@@ -521,7 +462,7 @@
       ],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1221863,
@@ -601,7 +542,7 @@
       ],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1217875,
@@ -668,7 +609,7 @@
       ],
       "posted_at": "2026-12-21T07:00:31",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-30T19:30:08.942206"
+      "last_seen_at": "2026-12-31T19:33:40.773438"
     },
     {
       "id": 1217264,
@@ -732,7 +673,127 @@
       ],
       "posted_at": "2026-12-21T01:42:18.645000",
       "first_seen_at": "2026-12-21T19:05:43.353113",
-      "last_seen_at": "2026-12-30T19:06:03.503182"
+      "last_seen_at": "2026-12-31T19:09:03.587287"
+    },
+    {
+      "id": 1216968,
+      "title": "数据运营与系统管理3人",
+      "company": "中央广播电视总台",
+      "brand": "中央广播电视总台",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231709967101461787",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "计算机科学与技术",
+        "软件工程",
+        "数据科学与大数据技术",
+        "管理科学与工程类",
+        "信息管理与信息系统",
+        "大数据管理与应用",
+        "信息资源管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科专业：计算机科学与技术（080901）、软件工程（080902）、数据科学与大数据技术（080910T）、信息管理与信息系统（120102）、大数据管理与应用（120108T）、信息资源管理（120503）\n研究生专业：计算机科学与技术（0812）、 软件工程（0835）、管理科学与工程（1201）、信息资源管理（1205）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础逻辑分析与数据分析能力",
+        "Python",
+        "SQL"
+      ],
+      "posted_at": "2026-12-18T02:18:00",
+      "first_seen_at": "2026-12-19T20:58:22.479740",
+      "last_seen_at": "2026-12-31T20:28:53.725168"
+    },
+    {
+      "id": 1213204,
+      "title": "数据治理工程师",
+      "company": "中国船舶集团有限公司第七〇四研究所",
+      "brand": "中国船舶集团有限公司第七〇四研究所",
+      "company_logo_url": "https://smeri.com.cn/logo.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://xiaoyuan.zhaopin.com/job/CCL1226837610J40916205005",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "统计学",
+        "人工智能",
+        "计算机类",
+        "信息管理与信息系统",
+        "信息资源管理"
+      ],
+      "graduation_requirement": "近两年毕业，具备数据治理相关研究、项目、实习或论文成果者优先",
+      "major_requirement": "数据治理、数据管理、计算机、信息管理、统计学、人工智能、信息资源管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验要求：不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 25000,
+      "skills": [
+        "数据治理基本框架",
+        "SQL/Python数据处理能力",
+        "数据查询、分析和问题排查",
+        "文档撰写",
+        "沟通协调",
+        "跨部门推动能力"
+      ],
+      "posted_at": "2026-12-16T22:23:46.442000",
+      "first_seen_at": "2026-12-17T19:06:50.530509",
+      "last_seen_at": "2026-12-31T21:12:55.257561"
     },
     {
       "id": 1212880,
@@ -789,7 +850,7 @@
       ],
       "posted_at": "2026-12-16T01:58:35",
       "first_seen_at": "2026-12-16T21:42:22.998610",
-      "last_seen_at": "2026-12-30T21:51:46.722160"
+      "last_seen_at": "2026-12-31T22:16:29.476593"
     },
     {
       "id": 1210308,
@@ -860,7 +921,7 @@
       ],
       "posted_at": "2026-12-15T09:39:05",
       "first_seen_at": "2026-12-15T20:57:13.548531",
-      "last_seen_at": "2026-12-30T21:04:51.380693"
+      "last_seen_at": "2027-01-01T00:05:25.327909"
     },
     {
       "id": 1209368,
@@ -1021,7 +1082,7 @@
       ],
       "posted_at": "2026-12-14T03:02:55.124000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1206617,
@@ -1076,7 +1137,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1202119,
@@ -1144,7 +1205,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:53.564477",
-      "last_seen_at": "2026-12-30T19:40:12.320638"
+      "last_seen_at": "2026-12-31T19:39:18.846004"
     },
     {
       "id": 1202117,
@@ -1212,7 +1273,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-30T19:39:50.565626"
+      "last_seen_at": "2026-12-31T19:38:40.822479"
     },
     {
       "id": 1203061,
@@ -1281,7 +1342,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-30T20:56:42.225981"
+      "last_seen_at": "2026-12-31T20:57:09.948774"
     },
     {
       "id": 1200652,
@@ -1341,64 +1402,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-30T20:01:04.108791"
-    },
-    {
-      "id": 1200842,
-      "title": "财务数据分析师",
-      "company": "首钢集团有限公司",
-      "brand": "首钢集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/pu1gr1Bajm22YfmVS2nfGqy.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=230640253738685254",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "数据科学与大数据技术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "数据科学与大数据技术专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7000,
-      "salary_max": 9000,
-      "skills": [
-        "数据收集",
-        "数据清洗",
-        "统计方法和工具",
-        "数据分析"
-      ],
-      "posted_at": "2026-12-09T02:43:43",
-      "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:06:10.221443"
     },
     {
       "id": 1200823,
@@ -1473,7 +1477,7 @@
       ],
       "posted_at": "2026-12-09T01:40:54",
       "first_seen_at": "2026-12-09T21:05:36.069676",
-      "last_seen_at": "2026-12-30T20:07:04.784595"
+      "last_seen_at": "2026-12-31T20:12:10.663565"
     },
     {
       "id": 1196600,
@@ -1539,7 +1543,7 @@
       ],
       "posted_at": "2026-12-08T03:41:14",
       "first_seen_at": "2026-12-08T19:12:22.635953",
-      "last_seen_at": "2026-12-30T20:45:07.610296"
+      "last_seen_at": "2026-12-31T21:01:36.647305"
     },
     {
       "id": 1197402,
@@ -1601,7 +1605,7 @@
       ],
       "posted_at": "2026-12-07T19:07:21.357000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-30T19:40:12.320638"
+      "last_seen_at": "2026-12-31T19:39:18.846004"
     },
     {
       "id": 1198134,
@@ -1659,7 +1663,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1194394,
@@ -1723,7 +1727,7 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-30T19:10:13.709478"
+      "last_seen_at": "2026-12-31T19:13:34.237925"
     },
     {
       "id": 1189991,
@@ -1787,7 +1791,7 @@
       ],
       "posted_at": "2026-12-03T07:58:26",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-30T19:57:23.258620"
+      "last_seen_at": "2026-12-31T20:52:56.034505"
     },
     {
       "id": 1185148,
@@ -1850,7 +1854,7 @@
       ],
       "posted_at": "2026-12-03T07:45:29",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-30T19:01:08.288361"
+      "last_seen_at": "2026-12-31T19:01:02.832772"
     },
     {
       "id": 1185149,
@@ -1910,7 +1914,7 @@
       ],
       "posted_at": "2026-12-03T07:39:43",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-30T19:01:08.288361"
+      "last_seen_at": "2026-12-31T19:01:02.832772"
     },
     {
       "id": 1184267,
@@ -1977,61 +1981,7 @@
       ],
       "posted_at": "2026-12-03T03:11:51",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-30T19:07:23.657181"
-    },
-    {
-      "id": 1188096,
-      "title": "数据科学",
-      "company": "中国计量科学研究院",
-      "brand": "中国计量科学研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/14AmXI2RkLR73lo8iH2zSRY1.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229773460149113406",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "公共事业",
-        "政府/事业单位"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "计算机科学与技术",
-        "数据科学与大数据技术",
-        "大数据管理与应用"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "大数据、计算机科学与技术、数学、统计学等",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T19:09:55.944848"
     }
   ]
 }
