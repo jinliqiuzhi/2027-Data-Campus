@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "from": "2026-12-03",
+  "updated": "2027-01-02",
+  "from": "2026-12-04",
   "jobs": [
     {
       "id": 1231511,
@@ -56,7 +56,7 @@
       ],
       "posted_at": "2026-12-29T13:10:20",
       "first_seen_at": "2026-12-30T19:24:49.184375",
-      "last_seen_at": "2026-12-31T19:28:49.419225"
+      "last_seen_at": "2027-01-01T19:27:50.785730"
     },
     {
       "id": 1228006,
@@ -112,7 +112,7 @@
       ],
       "posted_at": "2026-12-28T08:03:35",
       "first_seen_at": "2026-12-28T20:01:34.567656",
-      "last_seen_at": "2026-12-31T19:31:31.583714"
+      "last_seen_at": "2027-01-01T20:32:50.294404"
     },
     {
       "id": 1228567,
@@ -172,7 +172,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:56:23.615661",
-      "last_seen_at": "2026-12-31T20:53:14.723484"
+      "last_seen_at": "2027-01-01T20:44:43.038949"
     },
     {
       "id": 1225594,
@@ -242,7 +242,7 @@
       ],
       "posted_at": "2026-12-25T01:24:00.456000",
       "first_seen_at": "2026-12-25T19:16:40.539493",
-      "last_seen_at": "2026-12-31T19:23:08.141415"
+      "last_seen_at": "2027-01-01T19:15:05.198399"
     },
     {
       "id": 1224807,
@@ -320,7 +320,7 @@
       ],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-31T20:41:01.626028"
+      "last_seen_at": "2027-01-01T20:52:23.809062"
     },
     {
       "id": 1222574,
@@ -380,7 +380,7 @@
       ],
       "posted_at": "2026-12-23T12:13:51",
       "first_seen_at": "2026-12-23T20:26:39.444094",
-      "last_seen_at": "2026-12-31T19:47:41.166414"
+      "last_seen_at": "2027-01-01T20:42:52.195022"
     },
     {
       "id": 1221981,
@@ -462,7 +462,7 @@
       ],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-31T19:31:32.628159"
+      "last_seen_at": "2027-01-01T19:31:24.019137"
     },
     {
       "id": 1221863,
@@ -542,7 +542,7 @@
       ],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-31T19:27:44.388935"
+      "last_seen_at": "2027-01-01T19:27:04.673038"
     },
     {
       "id": 1217875,
@@ -609,7 +609,7 @@
       ],
       "posted_at": "2026-12-21T07:00:31",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-31T19:33:40.773438"
+      "last_seen_at": "2027-01-01T19:34:10.512592"
     },
     {
       "id": 1217264,
@@ -673,7 +673,7 @@
       ],
       "posted_at": "2026-12-21T01:42:18.645000",
       "first_seen_at": "2026-12-21T19:05:43.353113",
-      "last_seen_at": "2026-12-31T19:09:03.587287"
+      "last_seen_at": "2027-01-01T19:07:02.698433"
     },
     {
       "id": 1216968,
@@ -730,7 +730,7 @@
       ],
       "posted_at": "2026-12-18T02:18:00",
       "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-31T20:28:53.725168"
+      "last_seen_at": "2027-01-01T20:23:11.663912"
     },
     {
       "id": 1213204,
@@ -793,7 +793,7 @@
       ],
       "posted_at": "2026-12-16T22:23:46.442000",
       "first_seen_at": "2026-12-17T19:06:50.530509",
-      "last_seen_at": "2026-12-31T21:12:55.257561"
+      "last_seen_at": "2027-01-01T19:06:53.615825"
     },
     {
       "id": 1212880,
@@ -850,7 +850,7 @@
       ],
       "posted_at": "2026-12-16T01:58:35",
       "first_seen_at": "2026-12-16T21:42:22.998610",
-      "last_seen_at": "2026-12-31T22:16:29.476593"
+      "last_seen_at": "2027-01-01T22:03:19.401613"
     },
     {
       "id": 1210308,
@@ -921,7 +921,7 @@
       ],
       "posted_at": "2026-12-15T09:39:05",
       "first_seen_at": "2026-12-15T20:57:13.548531",
-      "last_seen_at": "2027-01-01T00:05:25.327909"
+      "last_seen_at": "2027-01-01T20:54:35.026143"
     },
     {
       "id": 1209368,
@@ -1082,7 +1082,7 @@
       ],
       "posted_at": "2026-12-14T03:02:55.124000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-31T19:24:04.868143"
+      "last_seen_at": "2027-01-01T19:20:46.625712"
     },
     {
       "id": 1206617,
@@ -1137,7 +1137,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-31T19:25:53.394574"
+      "last_seen_at": "2027-01-01T19:25:02.792539"
     },
     {
       "id": 1202119,
@@ -1205,7 +1205,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:53.564477",
-      "last_seen_at": "2026-12-31T19:39:18.846004"
+      "last_seen_at": "2027-01-01T19:37:29.420067"
     },
     {
       "id": 1202117,
@@ -1273,7 +1273,7 @@
       ],
       "posted_at": "2026-12-09T23:12:57.041000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-31T19:38:40.822479"
+      "last_seen_at": "2027-01-01T19:36:25.156816"
     },
     {
       "id": 1203061,
@@ -1342,7 +1342,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-31T20:57:09.948774"
+      "last_seen_at": "2027-01-01T20:32:50.064170"
     },
     {
       "id": 1200652,
@@ -1402,7 +1402,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-31T20:06:10.221443"
+      "last_seen_at": "2027-01-01T21:00:38.289808"
     },
     {
       "id": 1200823,
@@ -1477,7 +1477,7 @@
       ],
       "posted_at": "2026-12-09T01:40:54",
       "first_seen_at": "2026-12-09T21:05:36.069676",
-      "last_seen_at": "2026-12-31T20:12:10.663565"
+      "last_seen_at": "2027-01-01T21:04:25.750532"
     },
     {
       "id": 1196600,
@@ -1543,7 +1543,7 @@
       ],
       "posted_at": "2026-12-08T03:41:14",
       "first_seen_at": "2026-12-08T19:12:22.635953",
-      "last_seen_at": "2026-12-31T21:01:36.647305"
+      "last_seen_at": "2027-01-01T21:26:45.944132"
     },
     {
       "id": 1197402,
@@ -1605,7 +1605,7 @@
       ],
       "posted_at": "2026-12-07T19:07:21.357000",
       "first_seen_at": "2026-12-08T19:50:51.993559",
-      "last_seen_at": "2026-12-31T19:39:18.846004"
+      "last_seen_at": "2027-01-01T19:37:29.420067"
     },
     {
       "id": 1198134,
@@ -1663,7 +1663,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-31T20:28:53.725168"
+      "last_seen_at": "2027-01-01T20:23:11.663912"
     },
     {
       "id": 1194394,
@@ -1727,261 +1727,7 @@
       ],
       "posted_at": "2026-12-07T01:00:05",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-31T19:13:34.237925"
-    },
-    {
-      "id": 1189991,
-      "title": "27届-数据采集工程师（爬虫方向）",
-      "company": "阶跃星辰",
-      "brand": "阶跃星辰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vIH9J40qOzB3wcY0s2OrKEs.png",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/step/94905#/job/069acc45-6ac2-4425-a08c-fcbaae358396",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "爬虫工程师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "27届-数据采集工程师（爬虫方向）",
-      "major_requirement": "计算机、软件工程、数据相关专业，或具备相应项目实践经验；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python",
-        "代码调试和问题定位能力",
-        "常用 HTTP 请求与 HTML 解析工具，如 Requests、HTTPX、BeautifulSoup、lxml 或同类工具",
-        "HTTP/HTTPS、Cookie/Session、重定向、代理及 TLS 证书等基础知识",
-        "浏览器自动化实践",
-        "Selenium、Playwright 或同类工具",
-        "页面导航、加载等待、浏览器上下文管理及资源清理",
-        "超时、限速、有限重试等常见采集处理机制"
-      ],
-      "posted_at": "2026-12-03T07:58:26",
-      "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-31T20:52:56.034505"
-    },
-    {
-      "id": 1185148,
-      "title": "伊利2027届校招-人力数据分析培训生（总部）",
-      "company": "伊利股份",
-      "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://yili.hotjob.cn/wt/yili/web/index?brandCode=1&recruitType=1#postId=537067",
-      "status": "open",
-      "cities": [
-        "呼和浩特"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "呼和浩特"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "数学类",
-        "统计学类",
-        "统计学",
-        "计算机类",
-        "大数据管理与应用"
-      ],
-      "graduation_requirement": "伊利2027届校招-人力数据分析培训生（总部）",
-      "major_requirement": "统计学、大数据、数学、计算机等专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "流利英语口语能力",
-        "python",
-        "SQL",
-        "R",
-        "数据处理分析能力"
-      ],
-      "posted_at": "2026-12-03T07:45:29",
-      "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-31T19:01:02.832772"
-    },
-    {
-      "id": 1185149,
-      "title": "伊利2027届校招-人力培训生（总部-数据分析）",
-      "company": "伊利股份",
-      "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://yili.hotjob.cn/wt/yili/web/index?brandCode=1&recruitType=1#postId=537160",
-      "status": "open",
-      "cities": [
-        "呼和浩特"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "呼和浩特"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "统计学"
-      ],
-      "graduation_requirement": "伊利2027届校招-人力培训生（总部-数据分析）",
-      "major_requirement": "应用数学、统计学、大数据分析等专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析工具（如python、SQL、BI等）",
-        "数据统计",
-        "建模和分析",
-        "数据处理分析能力",
-        "逻辑分析能力",
-        "沟通能力"
-      ],
-      "posted_at": "2026-12-03T07:39:43",
-      "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-31T19:01:02.832772"
-    },
-    {
-      "id": 1184267,
-      "title": "数据岗",
-      "company": "中国电科发展战略研究中心",
-      "brand": "中国电科发展战略研究中心",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4netvL2DORrg1XX8EPXKRKr.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229773249930592908",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "经济学",
-        "统计学",
-        "电子信息类",
-        "计算机科学与技术",
-        "数据科学与大数据技术",
-        "信息管理与信息系统",
-        "工商管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "数据科学与大数据技术、信息管理与信息系统、统计学、应用数学、电子信息类、计算机科学与技术类、经济学、工商管理等相关领域专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "基础SQL语句",
-        "简单多表查询",
-        "Excel函数",
-        "数据透视表",
-        "统计学",
-        "数据分析基础理论",
-        "大数据",
-        "数据处理",
-        "文字功底"
-      ],
-      "posted_at": "2026-12-03T03:11:51",
-      "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-31T19:09:55.944848"
+      "last_seen_at": "2027-01-01T19:11:10.204115"
     }
   ]
 }
